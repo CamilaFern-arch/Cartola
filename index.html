@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Certificado de Pensiones Pagadas - AFP Capital</title>
+    <style>
+        @page {
+            size: letter;
+            margin: 20mm;
+        }
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #333333;
+            line-height: 1.5;
+            font-size: 13px;
+            margin: 0;
+            padding: 0;
+        }
+       .container {
+            width: 100%;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+       .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 40px;
+        }
+       .logo-container {
+            text-align: left;
+        }
+       .logo-main {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff6600; /* Color corporativo de SURA/Capital */
+            margin: 0;
+            letter-spacing: -0.5px;
+        }
+       .logo-sub {
+            font-size: 11px;
+            color: #666666;
+            margin: 0;
+            font-style: italic;
+        }
+       .document-title {
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+       .folio {
+            text-align: center;
+            font-size: 11px;
+            color: #555555;
+            margin-bottom: 30px;
+        }
+       .date-location {
+            text-align: right;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+       .grid-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px 30px;
+            margin-bottom: 30px;
+            background-color: #fafafa;
+            padding: 15px;
+            border-radius: 4px;
+            border: 1px solid #eaeaea;
+        }
+       .info-item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px dotted #dddddd;
+            padding-bottom: 3px;
+        }
+       .info-label {
+            font-weight: bold;
+            color: #555555;
+        }
+       .info-value {
+            text-align: right;
+            color: #1a1a1a;
+        }
+       .section-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #ff6600;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #ff6600;
+            padding-bottom: 4px;
+        }
+       .pension-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+       .pension-table th {
+            background-color: #f5f5f5;
+            color: #333333;
+            font-weight: bold;
+            text-align: left;
+            padding: 8px 12px;
+            border-bottom: 2px solid #dddddd;
+            font-size: 12px;
+        }
+       .pension-table td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #eeeeee;
+            font-size: 12px;
+        }
+       .pension-table tr:hover {
+            background-color: #fdfdfd;
+        }
+       .pension-table td.numeric {
+            text-align: right;
+        }
+       .pension-table th.numeric {
+            text-align: right;
+        }
+       .certified-text {
+            margin-top: 25px;
+            margin-bottom: 35px;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+       .signature-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 50px;
+            text-align: center;
+        }
+       .signature-line {
+            width: 220px;
+            border-top: 1px solid #999999;
+            margin-bottom: 8px;
+        }
+       .signature-name {
+            font-weight: bold;
+            font-size: 12px;
+            margin: 0;
+        }
+       .signature-title {
+            color: #666666;
+            font-size: 11px;
+            margin: 2px 0 0 0;
+        }
+       .page-break {
+            page-break-before: always;
+        }
+       .footer-note {
+            font-size: 10px;
+            color: #777777;
+            border-top: 1px solid #dddddd;
+            padding-top: 15px;
+            margin-top: 40px;
+            line-height: 1.4;
+        }
+       .page-2 {
+            padding-top: 50px;
+            font-size: 11px;
+            color: #666666;
+            text-align: center;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-container">
+                <p class="logo-main">AFP Capital</p>
+                <p class="logo-sub">Una empresa sura</p>
+            </div>
+        </div>
+
+        <div class="document-title">Certificado de Pensiones Pagadas</div>
+        <div class="folio">Folio de certificación: E350F-D48E2-91AC6-BF46E-K (*)</div>
+
+        <div class="date-location">Santiago, 24 de junio de 2026</div>
+
+        <div class="grid-info">
+            <div class="info-item">
+                <span class="info-label">Nombre:</span>
+                <span class="info-value">Maria De Las Mercedes Garaventa Silva</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">R.U.T:</span>
+                <span class="info-value">11.401.242-4</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Ciudad:</span>
+                <span class="info-value">Valparaiso</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Región:</span>
+                <span class="info-value">Quinta Region</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Fecha Afiliación:</span>
+                <span class="info-value">17-08-1988</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Fecha Ingreso:</span>
+                <span class="info-value">17-08-1988</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Fecha Nacimiento:</span>
+                <span class="info-value">10-06-1968</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Domicilio:</span>
+                <span class="info-value">Calle 8 266 Cerro Toro</span>
+            </div>
+            <div class="info-item" style="grid-column: span 2;">
+                <span class="info-label">Comuna:</span>
+                <span class="info-value">Valparaiso</span>
+            </div>
+        </div>
+
+        <div class="section-title">Detalle de las últimas Pensiones Pagadas</div>
+        
+        <table class="pension-table">
+            <thead>
+                <tr>
+                    <th>Mes de Pago</th>
+                    <th class="numeric">Pensión Bruta</th>
+                    <th class="numeric">Pensión Líquida</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>06/2026</td>
+                    <td class="numeric">$1.876.728</td>
+                    <td class="numeric">$1.711.165</td>
+                </tr>
+                <tr>
+                    <td>05/2026</td>
+                    <td class="numeric">$1.873.341</td>
+                    <td class="numeric">$1.708.035</td>
+                </tr>
+                <tr>
+                    <td>04/2026</td>
+                    <td class="numeric">$1.865.646</td>
+                    <td class="numeric">$1.700.988</td>
+                </tr>
+                <tr>
+                    <td>03/2026</td>
+                    <td class="numeric">$1.857.150</td>
+                    <td class="numeric">$1.693.261</td>
+                </tr>
+                <tr>
+                    <td>02/2026</td>
+                    <td class="numeric">$1.847.425</td>
+                    <td class="numeric">$1.684.369</td>
+                </tr>
+                <tr>
+                    <td>01/2026</td>
+                    <td class="numeric">$1.835.456</td>
+                    <td class="numeric">$1.673.440</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="certified-text">
+            Se extiende el presente certificado a petición del interesado, para los fines que estime convenientes.
+        </p>
+
+        <div class="signature-container">
+            <div class="signature-line"></div>
+            <p class="signature-name">Andrea Nuñez Montoya</p>
+            <p class="signature-title">Gerente de Servicio Clientes</p>
+            <p class="signature-title" style="font-weight: bold;">AFP Capital</p>
+        </div>
+
+        <div class="footer-note">
+            (*) Tiene una validez de 30 días, a contar de la fecha de emisión.<br>
+            La persona a la cual sea entregado, puede comprobar su validez ingresando a <strong>www.afpcapital.cl</strong>, haciendo clic en 'Validador de Certificado'.
+        </div>
+
+        <div class="page-break"></div>
+        <div class="header" style="margin-top: 20px;">
+            <div class="logo-container">
+                <p class="logo-main">AFP Capital</p>
+                <p class="logo-sub">Una empresa sura</p>
+            </div>
+        </div>
+        
+        <div class="page-2">
+            <p>Ante cualquier consulta contáctese con nosotros a través de <strong>www.afpcapital.cl</strong> o llamando al <strong>600 6600 900</strong> (celulares y extranjero: <strong>02-2 915 41 50</strong>).</p>
+            <p style="margin-top: 30px; font-weight: bold; color: #555555;">Este certificado ha sido emitido a través de nuestro sitio web www.afpcapital.cl</p>
+        </div>
+    </div>
+</body>
+</html>
